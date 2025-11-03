@@ -1,0 +1,46 @@
+# --- Python cache & virtual envs ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env/
+venv/
+.venv/
+
+# --- Model weights ---
+*.pth
+*.pt
+*.ckpt
+
+# --- Dataset / large assets ---
+datasets/
+dataset/
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.npy
+
+# --- Logs & outputs ---
+runs/
+outputs/
+logs/
+checkpoints/
+*.log
+
+# --- OS / IDE files ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Custom private files ---
+pvt_v2_b3.pth
+
+# --- Custom FCBFormer paths to ignore ---
+Trained models/FCBFormer_MST.pt
+gradcam_selected/
+Predictions/
+results/
+

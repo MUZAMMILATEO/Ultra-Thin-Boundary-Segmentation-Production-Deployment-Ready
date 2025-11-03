@@ -1,0 +1,61 @@
+# ========================================
+# Python cache & environments
+# ========================================
+__pycache__/
+*.py[cod]
+*.pyo
+.env/
+venv/
+.venv/
+.git/
+
+# ========================================
+# Model weights / checkpoints
+# ========================================
+*.pt
+*.pth
+*.ckpt
+
+# ========================================
+# Datasets / large assets
+# ========================================
+datasets/
+dataset/
+data/
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.npy
+
+# ========================================
+# Logs, outputs, and experiments
+# ========================================
+runs/
+outputs/
+logs/
+checkpoints/
+wandb/
+*.log
+
+# ========================================
+# IDE / OS files
+# ========================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ========================================
+# Custom or private files
+# ========================================
+# pvt_v2_b3.pth
+
+# ========================================
+# Project-specific ignores (FCBFormer)
+# ========================================
+Trained models/
+gradcam_selected/
+Predictions/
+results/
